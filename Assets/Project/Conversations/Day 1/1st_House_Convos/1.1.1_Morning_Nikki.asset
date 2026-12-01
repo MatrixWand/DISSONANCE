@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 167f4708237b9b743bf793e88e25fcbf, type: 3}
+  m_Name: 1.1.1_Morning_Nikki
+  m_EditorClassIdentifier: Assembly-CSharp::Dissonance.Dialogue.DialogueNodeData
+  speakerName: Nikki
+  dialogueText: Morning. You were out like a light.
+  options:
+  - optionText: I think I needed it
+    replyText: There's tea by the kettle.
+    advancesConversation: 1
+    nextNode: {fileID: 11400000, guid: d13fa98ad4facd94caf324c3615303c1, type: 2}
+  - optionText: Did I snore?
+    replyText: Only a little. But you were properly gone. Did it do you good?
+    advancesConversation: 0
+    nextNode: {fileID: 0}
+  - optionText: What time is it
+    replyText: Just gone seven, plenty of time. I only meant you slept so deeply.
+      Did you feel like you needed it?
+    advancesConversation: 0
+    nextNode: {fileID: 0}
+  objectiveToSetOnEnter: {fileID: 0}

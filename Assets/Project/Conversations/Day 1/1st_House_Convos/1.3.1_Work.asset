@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 167f4708237b9b743bf793e88e25fcbf, type: 3}
+  m_Name: 1.3.1_Work
+  m_EditorClassIdentifier: Assembly-CSharp::Dissonance.Dialogue.DialogueNodeData
+  speakerName: Nikki
+  dialogueText: "I\u2019ll see you after your shift. Text me if you\u2019re late."
+  options:
+  - optionText: Do we need anything on the way back?
+    replyText: "Nothing tonight, thanks. Just text me if you\u2019re running late,
+      all right?"
+    advancesConversation: 0
+    nextNode: {fileID: 0}
+  - optionText: Will do.
+    replyText: 
+    advancesConversation: 1
+    nextNode: {fileID: 0}
+  - optionText: "I won\u2019t be late."
+    replyText: "Probably not. Humour me anyway. You\u2019ll text if you are?"
+    advancesConversation: 0
+    nextNode: {fileID: 0}
+  objectiveToSetOnEnter: {fileID: 0}

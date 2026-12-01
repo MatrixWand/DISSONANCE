@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 167f4708237b9b743bf793e88e25fcbf, type: 3}
+  m_Name: 1.2_Feed_milo
+  m_EditorClassIdentifier: Assembly-CSharp::Dissonance.Dialogue.DialogueNodeData
+  speakerName: Nikki
+  dialogueText: "Can you feed Milo before you go? He\u2019s been telling me all about
+    it."
+  options:
+  - optionText: "Can it wait until I\u2019m back?"
+    replyText: "He\u2019d file a complaint. It takes two minutes. Can you do it now"
+    advancesConversation: 0
+    nextNode: {fileID: 0}
+  - optionText: "I\u2019m sure he has."
+    replyText: 
+    advancesConversation: 1
+    nextNode: {fileID: 0}
+  - optionText: "Where\u2019s his bowl?"
+    replyText: Same place as always, by the sink. So, can you do it before you head
+      off?
+    advancesConversation: 0
+    nextNode: {fileID: 0}
+  objectiveToSetOnEnter: {fileID: 11400000, guid: f496431ad0eb1334fa28b944e918d6fc, type: 2}
